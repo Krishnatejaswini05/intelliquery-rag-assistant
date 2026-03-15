@@ -1,0 +1,10 @@
+[
+  {
+    "query": "What is ARP spoofing?",
+    "keywords": ["arp spoofing", "arp poisoning"]
+  },
+  {
+    "query": "What is IP spoofing?",
+    "keywords": ["ip spoofing", "impersonate"]
+  }
+]
